@@ -1,0 +1,1 @@
+Tiles are static meshes that are meant to be connected together seamlessly to form a larger interior area.  They contain walls floors, doorways and corners.  Currently there is only the standard interior, which is like the interior of a tavern or a house, with wood floors.
